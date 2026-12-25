@@ -1,10 +1,10 @@
 # Dongguan Qirui Hardware Technology Co., Ltd.
 
-Custom sheet metal manufacturer in Dongguan, China since 2014.
+Custom sheet metal manufacturer in Dongguan, China since 2018.
 
 ## Company facts
 
-- Founded: 2014
+- Founded: 2018
 - Location: Qingxi Town, Dongguan, Guangdong, China
 - Facility: 13,000 sqm
 - Team: 138 people, including 10 structural engineers
